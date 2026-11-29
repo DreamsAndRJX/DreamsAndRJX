@@ -107,6 +107,7 @@
 <p align="center"> <img width="457" height="38" alt="image" src="https://github.com/user-attachments/assets/421e97d1-d5bd-4c6c-b307-1627ccf80778" /> &nbsp; &nbsp; pt-everypony 🏆! </p>
 <p align="center"> <img width="424" height="44" alt="image" src="https://github.com/user-attachments/assets/dd7bcca5-421c-4994-9ab0-2f287ae78315" /> &nbsp; &nbsp; pony-town-nominations 🏆! </p>
 <p align="center"> <img width="428" height="41" alt="image" src="https://github.com/user-attachments/assets/f94a02c1-2df2-4d76-a352-ce55911aceae" /> &nbsp; &nbsp; pony-town-nominations 🏆! </p>
+<p align="center"> <img width="467" height="29" alt="image" src="https://github.com/user-attachments/assets/84da1fe7-6c9d-4901-8dd1-53ff6c0478cf" /> &nbsp; &nbsp; THE-TEMPIST 🏆! </p>
 
 
 
