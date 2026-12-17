@@ -109,10 +109,7 @@
 <p align="center"> <img width="428" height="41" alt="image" src="https://github.com/user-attachments/assets/f94a02c1-2df2-4d76-a352-ce55911aceae" /> &nbsp; &nbsp; pony-town-nominations 🏆! </p>
 <p align="center"> <img width="467" height="29" alt="image" src="https://github.com/user-attachments/assets/84da1fe7-6c9d-4901-8dd1-53ff6c0478cf" /> &nbsp; &nbsp; THE-TEMPIST 🏆! </p>
 <p align="center"> <img width="461" height="40" alt="image" src="https://github.com/user-attachments/assets/17e82824-89b3-487b-ba99-abb61543403e" /> &nbsp; &nbsp; Ponytowns-treats 🏆! </p>
-
-
-
-
+<p align="center"> <img width="278" height="45" alt="image" src="https://github.com/user-attachments/assets/0d656ef7-e4d9-40b4-a9e5-d208b74f25c6" /> &nbsp; &nbsp; PT-OF-CHRISTMAS 🏆! </p>
 
 </details>
 </div>
