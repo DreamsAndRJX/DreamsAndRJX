@@ -27,5 +27,6 @@
 <p align="Center"> $${\color{#5ef4ba} ▼ }$$ $${\color{#6869c5} information }$$ &nbsp; <img width="18" height="18" alt="755adf1a-da46-4b6f-b10b-3ca3c166ca7f" src="https://github.com/user-attachments/assets/4fa40261-db1f-44ac-ba2c-0972d255e58a" /> </p>
 
 <p align="Left"> $${\color{#6869c5} slendytubbies }$$ and $${\color{#6869c5} teletubbies }$$ fan !!! also madness combat animations such as BMC or PRL, previously known as $${\color{#6869c5} Marcelo\ /\ DreamsAndRJX }$$. </p>
-<p align="Right"> text </p>
+<p align="Right"> $${\color{#6869c5} kleve }$$ and $${\color{#6869c5} klave }$$ / brute twins / cannibal twins $${\color{#772628} fanatic }$$ ! $${\color{#5ef4ba} | }$$ fun fact, they're not even infected !!! </p>
 <p align="Left"> meopw </p>
+<p align="Right"> text </p>
