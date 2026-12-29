@@ -27,8 +27,9 @@
 <p align="Left"> $${\color{#772628} Slendytubbies }$$ and $${\color{#6869c5} Teletubbies }$$ fan !!! also madness combat animations, previously known as $${\color{#772628} Marcelo\ /\ DreamsAndRJX }$$. </p>
 <p align="Right"> $${\color{#5ef4ba} Kleve }$$ and $${\color{#6869c5} Klave }$$ / brute twins / cannibal twins $${\color{#772628} fanatic }$$ ! </p>
 <p align="Left"> Fun fact : $${\color{#6869c5} Klave }$$ and $${\color{#5ef4ba} Kleve }$$ aren't even infected !!! </p>
-<p align="Right"> " You'd think it would get $${\color{#772628} tedious }$$ after this long, but it really hasn't. If anything, I'm more $${\color{#772628} excited }$$ than ever. At some point, I went from $${\color{#6869c5} dreading }$$ being caught to just $${\color{#772628} accepting }$$ that I can't be. "</p>
+<p align="Right"> " You'd think it would get $${\color{#772628} tedious }$$ after this long, but it really hasn't. If anything, I'm more $${\color{#772628} excited }$$ than ever. At some point, I went from $${\color{#6869c5} dreading }$$ being caught to just $${\color{#772628} accepting }$$ that I can't be. " </p>
 <p align="Left"> " $${\color{#772628} 2350,\ 2349,\ 2352, }$$ $${\color{#6869c5} 2348. }$$ They all died: And I couldn't $${\color{#5ef4ba} change }$$ a damn thing about it. No matter how... $${\color{#6869c5} hard }$$, how hard I ever $${\color{#6869c5} tried }$$. " </p>
+<p align="Right"> $${\color{#5ef4ba} multifandom }$$ + $${\color{#772628} multigenre }$$ ! ask abt anything !!! </p>
 
 <br/>
 <br/>
@@ -52,5 +53,25 @@
 <p align="Center"> <img width="467" height="29" alt="image" src="https://github.com/user-attachments/assets/84da1fe7-6c9d-4901-8dd1-53ff6c0478cf" /> &nbsp; &nbsp; THE-TEMPIST 🏆! </p>
 <p align="Center"> <img width="373" height="37" alt="image" src="https://github.com/user-attachments/assets/b3421697-60ab-4cfb-b5ab-b08c51dfccbc" /> &nbsp; &nbsp; pt-everypony 🏆! (updated 💜) </p>
 
+</details>
+</div>
+
 <br/>
+
+<p align="Center"> <img width="3000" height="50" alt="tumblr_278d616e9d4abd1e829d49ae6bd2281d_5add0aaa_2048" src="https://github.com/user-attachments/assets/84cdb24b-59f1-4ce3-9bb3-193a71ebfef6" /> </p>
+
 <br/>
+
+<p align="Center"> <img width="2115" height="763" alt="image" src="https://github.com/user-attachments/assets/32f71a5a-cfcc-4055-a3e2-08fba2acf0a5" /> </p>
+
+<br/>
+
+<p align="Center"> $${\color{#5ef4ba} ▼ }$$ $${\color{#6869c5} links }$$ &nbsp; <img width="20" height="20" alt="d3f5eb7c-eaf5-4b90-bc7a-16e8815891ae" src="https://github.com/user-attachments/assets/57ece1a9-f945-4359-9a88-6ee50b7cf658" /> </p>
+
+<br/>
+
+
+
+<br/>
+
+<p align="Center"> <img width="3000" height="50" alt="tumblr_278d616e9d4abd1e829d49ae6bd2281d_5add0aaa_2048" src="https://github.com/user-attachments/assets/84cdb24b-59f1-4ce3-9bb3-193a71ebfef6" /> </p>
