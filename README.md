@@ -11,4 +11,21 @@
 
 <p align="Center"> $${\color{#772628} ⊹₊˚‧︵‿₊୨∘୧₊‿︵‧˚₊⊹ }$$ </p>
 
-<p align="Center"> other platforms linked below within the 'links' section. &nbsp; &nbsp; $${\color{#5ef4ba} | }$$ &nbsp; &nbsp; i might follow back! </p>
+<p align="Center"> $${\color{#6869c5} dreamsandrjx }$$ usually on other platforms: linked below within the 'links' section. &nbsp; &nbsp; $${\color{#5ef4ba} | }$$ &nbsp; &nbsp; i might follow back! </p>
+<p align="Center"> less active on pony town. i like playing different games but i'll still play on occasion or i am usually offtab. </p>
+
+<br/>
+
+<img width="3000" height="50" alt="tumblr_278d616e9d4abd1e829d49ae6bd2281d_5add0aaa_2048" src="https://github.com/user-attachments/assets/84cdb24b-59f1-4ce3-9bb3-193a71ebfef6" />
+
+<br/>
+<br/>
+<br/>
+
+<img align="Left" src="https://github.com/user-attachments/assets/7194c944-4586-4a8c-8b63-c1c40265c4f2" />
+
+<p align="Center"> $${\color{#5ef4ba} ▼ }$$ $${\color{#6869c5} information }$$ &nbsp; <img width="18" height="18" alt="755adf1a-da46-4b6f-b10b-3ca3c166ca7f" src="https://github.com/user-attachments/assets/4fa40261-db1f-44ac-ba2c-0972d255e58a" /> </p>
+
+<p align="Left"> $${\color{#6869c5} slendytubbies }$$ and $${\color{#6869c5} teletubbies }$$ fan !!! also madness combat animations such as BMC or PRL, previously known as $${\color{#6869c5} Marcelo\ /\ DreamsAndRJX }$$. </p>
+<p align="Right"> text </p>
+<p align="Left"> meopw </p>
