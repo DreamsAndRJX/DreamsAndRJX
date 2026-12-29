@@ -26,9 +26,9 @@
 
 <p align="Center"> $${\color{#5ef4ba} ▼ }$$ $${\color{#6869c5} information }$$ &nbsp; <img width="18" height="18" alt="755adf1a-da46-4b6f-b10b-3ca3c166ca7f" src="https://github.com/user-attachments/assets/4fa40261-db1f-44ac-ba2c-0972d255e58a" /> </p>
 
-<p align="Left"> $${\color{#6869c5} slendytubbies }$$ and $${\color{#6869c5} teletubbies }$$ fan !!! also madness combat animations, previously known as $${\color{#6869c5} Marcelo\ /\ DreamsAndRJX }$$. </p>
-<p align="Right"> $${\color{#6869c5} Kleve }$$ and $${\color{#6869c5} Klave }$$ / brute twins / cannibal twins $${\color{#772628} fanatic }$$ ! </p>
-<p align="Left"> fun fact, $${\color{#6869c5} Klave }$$ and $${\color{#6869c5} Kleve }$$ aren't even infected !!! </p>
+<p align="Left"> $${\color{#772628} slendytubbies }$$ and $${\color{#6869c5} teletubbies }$$ fan !!! also madness combat animations, previously known as $${\color{#772628} Marcelo\ /\ DreamsAndRJX }$$. </p>
+<p align="Right"> $${\color{#5ef4ba} Kleve }$$ and $${\color{#6869c5} Klave }$$ / brute twins / cannibal twins $${\color{#772628} fanatic }$$ ! </p>
+<p align="Left"> fun fact, $${\color{#6869c5} Klave }$$ and $${\color{#5ef4ba} Kleve }$$ aren't even infected !!! </p>
 <p align="Right"> "  "</p>
 <p align="Left"> meopw </p>
 
