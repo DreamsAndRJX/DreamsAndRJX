@@ -29,7 +29,7 @@
 <p align="Left"> Fun fact : $${\color{#6869c5} Klave }$$ and $${\color{#5ef4ba} Kleve }$$ aren't even infected !!! </p>
 <p align="Right"> " You'd think it would get $${\color{#772628} tedious }$$ after this long, but it really hasn't. If anything, I'm more $${\color{#772628} excited }$$ than ever. At some point, I went from $${\color{#6869c5} dreading }$$ being caught to just $${\color{#772628} accepting }$$ that I can't be. "</p>
 <br/>
-<p align="Left"> " $${\color{#772628} 2350,\ 2349,\ 2352, }$$ $${\color{#6869c5} 2348. }$$ They all died: And I couldn't $${\color{#5ef4ba} change }$$ a damn thing about it. No matter how... hard, how hard I ever tried. " </p>
+<p align="Left"> " $${\color{#772628} 2350,\ 2349,\ 2352, }$$ $${\color{#6869c5} 2348. }$$ They all died: And I couldn't $${\color{#5ef4ba} change }$$ a damn thing about it. No matter how... $${\color{#6869c5} hard }$$, how hard I ever $${\color{#6869c5} tried }$$. " </p>
 
 <br/>
 <br/>
@@ -43,18 +43,12 @@
 <br/>
 <br/>
 
-<div align="Center">
-<details>
-<summary> $${\color{#6869c5} awards }$$ ( more will come back soon, getting ) </summary>
+<p align="Center"> $${\color{#5ef4ba} ▼ }$$ $${\color{#6869c5} information }$$ &nbsp; <img width="18" height="18" alt="755adf1a-da46-4b6f-b10b-3ca3c166ca7f" src="https://github.com/user-attachments/assets/4fa40261-db1f-44ac-ba2c-0972d255e58a" /> </p>
 
-<p align="center"> <img width="705" height="47" alt="image" src="https://github.com/user-attachments/assets/e1be439e-dd6f-4536-982f-6cf2b9c9753b" /> &nbsp; &nbsp; Knox-Event 🏆! </p>
+<p align="Left"> <img width="705" height="47" alt="image" src="https://github.com/user-attachments/assets/e1be439e-dd6f-4536-982f-6cf2b9c9753b" /> &nbsp; &nbsp; Knox-Event 🏆! </p>
 <p align="center"> <img width="428" height="41" alt="image" src="https://github.com/user-attachments/assets/f94a02c1-2df2-4d76-a352-ce55911aceae" /> &nbsp; &nbsp; pony-town-nominations 🏆! </p>
-<p align="center"> <img width="278" height="45" alt="image" src="https://github.com/user-attachments/assets/0d656ef7-e4d9-40b4-a9e5-d208b74f25c6" /> &nbsp; &nbsp; PT-OF-CHRISTMAS 🏆! </p>
+<p align="Left"> <img width="278" height="45" alt="image" src="https://github.com/user-attachments/assets/0d656ef7-e4d9-40b4-a9e5-d208b74f25c6" /> &nbsp; &nbsp; PT-OF-CHRISTMAS 🏆! </p>
 <p align="center"> <img width="467" height="29" alt="image" src="https://github.com/user-attachments/assets/84da1fe7-6c9d-4901-8dd1-53ff6c0478cf" /> &nbsp; &nbsp; THE-TEMPIST 🏆! </p>
-
-
-</details>
-</div>
 
 <br/>
 <br/>
