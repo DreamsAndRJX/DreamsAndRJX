@@ -38,17 +38,20 @@
 
 <br/>
 
-<img width="2048" height="918" alt="image" src="https://github.com/user-attachments/assets/b7e64973-1ff5-4773-a680-a4cbb9df0597" />
+<p align="Center"> <img width="2048" height="918" alt="image" src="https://github.com/user-attachments/assets/b7e64973-1ff5-4773-a680-a4cbb9df0597" /> </p>
 
 <br/>
 <br/>
 
-<p align="Center"> $${\color{#5ef4ba} ▼ }$$ <img width="20" height="20" alt="MUSIC OF TIME" src="https://github.com/user-attachments/assets/cb61b404-d0d8-45a2-8f9c-147f8d504064" /> $${\color{#772628} awards }$$ </p>
+<div align="center">
+<details>
+<summary> <img width="20" height="20" alt="tumblr_3faa5e8e3fda7d285f3a0e9ec85a43b5_d296add2_75" src="https://github.com/user-attachments/assets/0ce6e8d9-8daa-4c89-8206-38926c1916cf" /> $${\color{#6869c5} awards }$$ ! ( $${\color{#5ef4ba} will\ be\ updated }$$ ) </summary>
 
-<p align="Left"> <img width="705" height="47" alt="image" src="https://github.com/user-attachments/assets/e1be439e-dd6f-4536-982f-6cf2b9c9753b" /> &nbsp; &nbsp; Knox-Event 🏆! </p>
-<p align="center"> <img width="428" height="41" alt="image" src="https://github.com/user-attachments/assets/f94a02c1-2df2-4d76-a352-ce55911aceae" /> &nbsp; &nbsp; pony-town-nominations 🏆! </p>
-<p align="Left"> <img width="278" height="45" alt="image" src="https://github.com/user-attachments/assets/0d656ef7-e4d9-40b4-a9e5-d208b74f25c6" /> &nbsp; &nbsp; PT-OF-CHRISTMAS 🏆! </p>
-<p align="center"> <img width="467" height="29" alt="image" src="https://github.com/user-attachments/assets/84da1fe7-6c9d-4901-8dd1-53ff6c0478cf" /> &nbsp; &nbsp; THE-TEMPIST 🏆! </p>
+<p align="Center"> <img width="705" height="47" alt="image" src="https://github.com/user-attachments/assets/e1be439e-dd6f-4536-982f-6cf2b9c9753b" /> &nbsp; &nbsp; Knox-Event 🏆! </p>
+<p align="Center"> <img width="428" height="41" alt="image" src="https://github.com/user-attachments/assets/f94a02c1-2df2-4d76-a352-ce55911aceae" /> &nbsp; &nbsp; pony-town-nominations 🏆! </p>
+<p align="Center"> <img width="278" height="45" alt="image" src="https://github.com/user-attachments/assets/0d656ef7-e4d9-40b4-a9e5-d208b74f25c6" /> &nbsp; &nbsp; PT-OF-CHRISTMAS 🏆! </p>
+<p align="Center"> <img width="467" height="29" alt="image" src="https://github.com/user-attachments/assets/84da1fe7-6c9d-4901-8dd1-53ff6c0478cf" /> &nbsp; &nbsp; THE-TEMPIST 🏆! </p>
+<p align="Center"> <img width="373" height="37" alt="image" src="https://github.com/user-attachments/assets/b3421697-60ab-4cfb-b5ab-b08c51dfccbc" /> &nbsp; &nbsp; pt-everypony 🏆! (updated 💜) </p>
 
 <br/>
 <br/>
