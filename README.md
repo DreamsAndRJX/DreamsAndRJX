@@ -11,36 +11,41 @@
 
 <p align="Center"> $${\color{#772628} ⊹₊˚‧︵‿₊୨∘୧₊‿︵‧˚₊⊹ }$$ </p>
 
-<p align="Center"> $${\color{#6869c5} dreamsandrjx }$$ usually on other platforms: linked below within the 'links' section. &nbsp; &nbsp; $${\color{#5ef4ba} | }$$ &nbsp; &nbsp; i might follow back! </p>
-<p align="Center"> less active on pony town. i like playing different games but i'll still play on occasion or i am usually offtab. </p>
+<p align="Center"> $${\color{#6869c5} DreamsAndRJX }$$ usually on other platforms: linked below within the 'links' section. &nbsp; &nbsp; $${\color{#5ef4ba} | }$$ &nbsp; &nbsp; I might follow back! </p>
+<p align="Center"> Less active on pony town. I like playing different games but I'll still play on occasion. Or when on I am usually offtab. </p>
 
 <br/>
 
 <p align="Center"> <img width="3000" height="50" alt="tumblr_278d616e9d4abd1e829d49ae6bd2281d_5add0aaa_2048" src="https://github.com/user-attachments/assets/84cdb24b-59f1-4ce3-9bb3-193a71ebfef6" /> </p>
 
-<br/>
-<br/>
 <br/>
 
 <img align="Left" src="https://github.com/user-attachments/assets/7194c944-4586-4a8c-8b63-c1c40265c4f2" />
 
 <p align="Center"> $${\color{#5ef4ba} ▼ }$$ $${\color{#6869c5} information }$$ &nbsp; <img width="18" height="18" alt="755adf1a-da46-4b6f-b10b-3ca3c166ca7f" src="https://github.com/user-attachments/assets/4fa40261-db1f-44ac-ba2c-0972d255e58a" /> </p>
 
-<p align="Left"> $${\color{#772628} slendytubbies }$$ and $${\color{#6869c5} teletubbies }$$ fan !!! also madness combat animations, previously known as $${\color{#772628} Marcelo\ /\ DreamsAndRJX }$$. </p>
+<p align="Left"> $${\color{#772628} Slendytubbies }$$ and $${\color{#6869c5} Teletubbies }$$ fan !!! also madness combat animations, previously known as $${\color{#772628} Marcelo\ /\ DreamsAndRJX }$$. </p>
 <p align="Right"> $${\color{#5ef4ba} Kleve }$$ and $${\color{#6869c5} Klave }$$ / brute twins / cannibal twins $${\color{#772628} fanatic }$$ ! </p>
-<p align="Left"> fun fact, $${\color{#6869c5} Klave }$$ and $${\color{#5ef4ba} Kleve }$$ aren't even infected !!! </p>
-<p align="Right"> "  "</p>
-<p align="Left"> meopw </p>
+<p align="Left"> Fun fact : $${\color{#6869c5} Klave }$$ and $${\color{#5ef4ba} Kleve }$$ aren't even infected !!! </p>
+<p align="Right"> " You'd think it would get $${\color{#772628} tedious }$$ after this long, but it really hasn't. If anything, I'm more $${\color{#772628} excited }$$ than ever. At some point, I went from $${\color{#6869c5} dreading }$$ being caught to just $${\color{#772628} accepting }$$ that I can't be. "</p>
+<br/>
+<p align="Left"> " $${\color{#772628} 2350,\ 2349,\ 2352, }$$ $${\color{#6869c5} 2348. }$$ They all died: And I couldn't $${\color{#5ef4ba} change }$$ a damn thing about it. No matter how... hard, how hard I ever tried. " </p>
 
 <br/>
 <br/>
 
 <p align="Center"> <img width="3000" height="50" alt="tumblr_278d616e9d4abd1e829d49ae6bd2281d_5add0aaa_2048" src="https://github.com/user-attachments/assets/84cdb24b-59f1-4ce3-9bb3-193a71ebfef6" /> </p>
 
+<br/>
+
+<img width="2048" height="918" alt="image" src="https://github.com/user-attachments/assets/b7e64973-1ff5-4773-a680-a4cbb9df0597" />
+
+<br/>
+<br/>
 
 <div align="Center">
 <details>
-<summary> $${\color{#6869c5} awards }$$ ( being edited !!! ) </summary>
+<summary> $${\color{#6869c5} awards }$$ ( more will come back soon, getting ) </summary>
 
 <p align="center"> <img width="705" height="47" alt="image" src="https://github.com/user-attachments/assets/e1be439e-dd6f-4536-982f-6cf2b9c9753b" /> &nbsp; &nbsp; Knox-Event 🏆! </p>
 <p align="center"> <img width="428" height="41" alt="image" src="https://github.com/user-attachments/assets/f94a02c1-2df2-4d76-a352-ce55911aceae" /> &nbsp; &nbsp; pony-town-nominations 🏆! </p>
