@@ -43,7 +43,7 @@
 <br/>
 <br/>
 
-<p align="Center"> $${\color{#5ef4ba} ▼ }$$ $${\color{#6869c5} information }$$ &nbsp; <img width="18" height="18" alt="755adf1a-da46-4b6f-b10b-3ca3c166ca7f" src="https://github.com/user-attachments/assets/4fa40261-db1f-44ac-ba2c-0972d255e58a" /> </p>
+<p align="Center"> $${\color{#5ef4ba} ▼ }$$ <img width="20" height="20" alt="MUSIC OF TIME" src="https://github.com/user-attachments/assets/cb61b404-d0d8-45a2-8f9c-147f8d504064" /> $${\color{#772628} awards }$$ </p>
 
 <p align="Left"> <img width="705" height="47" alt="image" src="https://github.com/user-attachments/assets/e1be439e-dd6f-4536-982f-6cf2b9c9753b" /> &nbsp; &nbsp; Knox-Event 🏆! </p>
 <p align="center"> <img width="428" height="41" alt="image" src="https://github.com/user-attachments/assets/f94a02c1-2df2-4d76-a352-ce55911aceae" /> &nbsp; &nbsp; pony-town-nominations 🏆! </p>
