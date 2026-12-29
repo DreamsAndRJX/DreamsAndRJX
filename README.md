@@ -28,5 +28,25 @@
 
 <p align="Left"> $${\color{#6869c5} slendytubbies }$$ and $${\color{#6869c5} teletubbies }$$ fan !!! also madness combat animations such as BMC or PRL, previously known as $${\color{#6869c5} Marcelo\ /\ DreamsAndRJX }$$. </p>
 <p align="Right"> $${\color{#6869c5} kleve }$$ and $${\color{#6869c5} klave }$$ / brute twins / cannibal twins $${\color{#772628} fanatic }$$ ! $${\color{#5ef4ba} | }$$ fun fact, they're not even infected !!! </p>
+<p align="Left">  </p>
+<p align="Right"> still editing this dont bother me </p>
 <p align="Left"> meopw </p>
-<p align="Right"> text </p>
+
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+
+<div align="Center">
+<details>
+<summary> $${\color{#6869c5} awards }$$ ( being edited !!! ) </summary>
+
+<p align="center"> <img width="705" height="47" alt="image" src="https://github.com/user-attachments/assets/e1be439e-dd6f-4536-982f-6cf2b9c9753b" /> &nbsp; &nbsp; Knox-Event 🏆! </p>
+<p align="center"> <img width="428" height="41" alt="image" src="https://github.com/user-attachments/assets/f94a02c1-2df2-4d76-a352-ce55911aceae" /> &nbsp; &nbsp; pony-town-nominations 🏆! </p>
+<p align="center"> <img width="278" height="45" alt="image" src="https://github.com/user-attachments/assets/0d656ef7-e4d9-40b4-a9e5-d208b74f25c6" /> &nbsp; &nbsp; PT-OF-CHRISTMAS 🏆! </p>
+<p align="center"> <img width="467" height="29" alt="image" src="https://github.com/user-attachments/assets/84da1fe7-6c9d-4901-8dd1-53ff6c0478cf" /> &nbsp; &nbsp; THE-TEMPIST 🏆! </p>
+
+
+</details>
+</div>
