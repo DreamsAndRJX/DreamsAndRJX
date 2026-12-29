@@ -16,7 +16,7 @@
 
 <br/>
 
-<img width="3000" height="50" alt="tumblr_278d616e9d4abd1e829d49ae6bd2281d_5add0aaa_2048" src="https://github.com/user-attachments/assets/84cdb24b-59f1-4ce3-9bb3-193a71ebfef6" />
+<p align="Center"> <img width="3000" height="50" alt="tumblr_278d616e9d4abd1e829d49ae6bd2281d_5add0aaa_2048" src="https://github.com/user-attachments/assets/84cdb24b-59f1-4ce3-9bb3-193a71ebfef6" /> </p>
 
 <br/>
 <br/>
@@ -27,16 +27,13 @@
 <p align="Center"> $${\color{#5ef4ba} ▼ }$$ $${\color{#6869c5} information }$$ &nbsp; <img width="18" height="18" alt="755adf1a-da46-4b6f-b10b-3ca3c166ca7f" src="https://github.com/user-attachments/assets/4fa40261-db1f-44ac-ba2c-0972d255e58a" /> </p>
 
 <p align="Left"> $${\color{#6869c5} slendytubbies }$$ and $${\color{#6869c5} teletubbies }$$ fan !!! also madness combat animations such as BMC or PRL, previously known as $${\color{#6869c5} Marcelo\ /\ DreamsAndRJX }$$. </p>
-<p align="Right"> $${\color{#6869c5} kleve }$$ and $${\color{#6869c5} klave }$$ / brute twins / cannibal twins $${\color{#772628} fanatic }$$ ! $${\color{#5ef4ba} | }$$ fun fact, they're not even infected !!! </p>
-<p align="Left">  </p>
+<p align="Right"> $${\color{#6869c5} Kleve }$$ and $${\color{#6869c5} Klave }$$ / brute twins / cannibal twins $${\color{#772628} fanatic }$$ ! </p>
+<p align="Left"> fun fact, $${\color{#6869c5} Klave }$$ and $${\color{#6869c5} Kleve }$$ aren't even infected !!! </p>
 <p align="Right"> still editing this dont bother me </p>
 <p align="Left"> meopw </p>
 
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
+<p align="Center"> <img width="3000" height="50" alt="tumblr_278d616e9d4abd1e829d49ae6bd2281d_5add0aaa_2048" src="https://github.com/user-attachments/assets/84cdb24b-59f1-4ce3-9bb3-193a71ebfef6" /> </p>
+
 
 <div align="Center">
 <details>
