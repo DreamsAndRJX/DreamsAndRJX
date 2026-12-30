@@ -40,7 +40,6 @@
 <p align="Center"> <img width="2048" height="918" alt="image" src="https://github.com/user-attachments/assets/b7e64973-1ff5-4773-a680-a4cbb9df0597" /> </p>
 
 <br/>
-<br/>
 
 <div align="center">
 <details>
