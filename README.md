@@ -29,7 +29,6 @@
 <p align="Left"> Fun fact : $${\color{#6869c5} Klave }$$ and $${\color{#5ef4ba} Kleve }$$ aren't even infected !!! </p>
 <p align="Right"> " You'd think it would get $${\color{#772628} tedious }$$ after this long, but it really hasn't. If anything, I'm more $${\color{#772628} excited }$$ than ever. At some point, I went from $${\color{#6869c5} dreading }$$ being caught to just $${\color{#772628} accepting }$$ that I can't be. " </p>
 <p align="Left"> " $${\color{#772628} 2350,\ 2349,\ 2352, }$$ $${\color{#6869c5} 2348. }$$ They all died: And I couldn't $${\color{#5ef4ba} change }$$ a damn thing about it. No matter how... $${\color{#6869c5} hard }$$, how hard I ever $${\color{#6869c5} tried }$$. " </p>
-<p align="Right"> $${\color{#5ef4ba} multifandom }$$ + $${\color{#772628} multigenre }$$ ! ask abt anything !!! </p>
 
 <br/>
 <br/>
