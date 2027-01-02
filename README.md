@@ -50,7 +50,10 @@
 <p align="Center"> <img width="278" height="45" alt="image" src="https://github.com/user-attachments/assets/0d656ef7-e4d9-40b4-a9e5-d208b74f25c6" /> &nbsp; &nbsp; PT-OF-CHRISTMAS 🏆! </p>
 <p align="Center"> <img width="467" height="29" alt="image" src="https://github.com/user-attachments/assets/84da1fe7-6c9d-4901-8dd1-53ff6c0478cf" /> &nbsp; &nbsp; THE-TEMPIST 🏆! </p>
 <p align="Center"> <img width="373" height="37" alt="image" src="https://github.com/user-attachments/assets/b3421697-60ab-4cfb-b5ab-b08c51dfccbc" /> &nbsp; &nbsp; pt-everypony 🏆! (updated 💜) </p>
-<p align="Center"> <img width="403" height="45" alt="image" src="https://github.com/user-attachments/assets/16dd4b3f-956a-4920-9a3d-ee521c8c0f8c" /> &nbsp; &nbsp; PT-LIMINAL-TITLES 🏆! ( new! 💜)
+<p align="Center"> <img width="403" height="45" alt="image" src="https://github.com/user-attachments/assets/16dd4b3f-956a-4920-9a3d-ee521c8c0f8c" /> &nbsp; &nbsp; PT-LIMINAL-TITLES 🏆! ( new! 💜) </p>
+<p align="Center">  <img width="449" height="43" alt="image" src="https://github.com/user-attachments/assets/6248a21d-3492-4e2c-95f7-4cc5491c288e" /> &nbsp; &nbsp; SPECTERS-PUPPETS 🏆! ( new! 💜) </p>
+<p align="Center">  <img width="293" height="89" alt="image" src="https://github.com/user-attachments/assets/d5f48569-26f8-4336-82c9-9fb26d6116a0" /> &nbsp; &nbsp; pt-fandom 🏆! ( new! 💜) </p>
+
 
 
 </details>
